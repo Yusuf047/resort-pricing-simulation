@@ -1,0 +1,11 @@
+metric,$280,$360
+mean_profit,59968.6143,77484.0084
+sd_profit,3273.2416,6112.1563
+p5_profit,54729.1976,65071.871
+p95_profit,65463.8688,86504.8422
+prob_loss,0.0,0.0
+prob_below_55k,0.0602,0.0003
+prob_sold_out,0.8946,0.0361
+prob_turn_away,0.8824,0.0327
+mean_compensation,5224.7,85.68
+mean_occupied,278.0214,244.6847

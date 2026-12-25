@@ -1,0 +1,18 @@
+{
+  "trials_per_rate": 100000,
+  "seed": 42,
+  "mean_profit": {
+    "$280": 59969,
+    "$360": 77484
+  },
+  "mean_advantage_of_360": 17515,
+  "advantage_95pct_ci": [
+    17467,
+    17564
+  ],
+  "break_even_demand_multiplier_at_360": 0.748,
+  "mean_profit_if_only_booked_guests_are_compensated": {
+    "$280": 65187,
+    "$360": 77570
+  }
+}
